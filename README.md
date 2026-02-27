@@ -17,4 +17,14 @@ Python projects focused on Financial Back Office automation.
 - Data Cleaning Pipeline (Pandas)
 
 ## Goal
-Building automation solutions for financial operations and investment environments.
+## Python Projects — Financial Back Office Automation
+
+Projetos desenvolvidos para simular rotinas de back office no mercado financeiro:
+
+- Reconciliação de posições
+- Cálculo de NAV
+- Limpeza de dados
+- Utilidades financeiras em Python
+
+**Stack:**  
+Python • Pandas • Data Processing • Automation
