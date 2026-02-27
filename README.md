@@ -1,16 +1,20 @@
-## Hi there 👋
+# Laura Lopes
 
-<!--
-**Laura-LopesL/Laura-LopesL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python projects focused on Financial Back Office automation.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Pandas
+- Data Cleaning
+- Portfolio NAV Calculation
+- Position Reconciliation
+- Financial Data Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- NAV Calculator (fund quota calculation)
+- Position Reconciliation Tool
+- Market Data Scraper
+- Data Cleaning Pipeline (Pandas)
+
+## Goal
+Building automation solutions for financial operations and investment environments.
