@@ -1,30 +1,40 @@
 # Laura Lopes
 
-Python projects focused on Financial Back Office automation.
+Software Engineering student interested in data, automation and financial applications.
 
-## Skills
-- Python
-- Pandas
-- Data Cleaning
-- Portfolio NAV Calculation
-- Position Reconciliation
-- Financial Data Automation
+Currently building projects in Python focused on data processing, persistence and automation.
 
-## Projects
-- NAV Calculator (fund quota calculation)
-- Position Reconciliation Tool
-- Market Data Scraper
-- Data Cleaning Pipeline (Pandas)
+## Tech
 
-## Goal
-## Python Projects — Financial Back Office Automation
+Python • Pandas • SQL • SQLite • Power BI • Git
 
-Projetos desenvolvidos para simular rotinas de back office no mercado financeiro:
+## Featured projects
 
-- Reconciliação de posições
-- Cálculo de NAV
-- Limpeza de dados
-- Utilidades financeiras em Python
+### TaskFlow
+Command-line task manager built with Python and SQLite.
 
-**Stack:**  
-Python • Pandas • Data Processing • Automation
+- Task and project management
+- SQLite persistence
+- Filtering and data validation
+- Database schema migration
+- 28 automated tests
+- GitHub Actions CI
+
+[View repository](https://github.com/Laura-LopesL/taskflow)
+
+### pandas-clean-kit
+Data cleaning pipeline built with Python and Pandas.
+
+- CSV data processing
+- Column normalization
+- Numeric type conversion
+- Duplicate handling
+- Data quality reporting
+- Parquet export
+- Automated tests and CI
+
+[View repository](https://github.com/Laura-LopesL/pandas-clean-kit)
+
+## Currently learning
+
+Financial modeling, data analysis and software development.
